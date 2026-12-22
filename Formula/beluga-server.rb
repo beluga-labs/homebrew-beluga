@@ -1,7 +1,7 @@
 class BelugaServer < Formula
   desc "Run Claude Code across your projects, from your phone (the beluga command)"
   homepage "https://github.com/beluga-labs/beluga"
-  version "3.14.1"
+  version "3.15.1"
   license "MIT"
 
   livecheck do
@@ -13,22 +13,22 @@ class BelugaServer < Formula
   on_macos do
     on_arm do
       url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/beluga-server-darwin-arm64.tar.gz"
-      sha256 "bfa6e490a4f1c4e5efefacbfc8b86fc7471efac9aa208c1dc5021e5e90927c76"
+      sha256 "dc8a63e85ffc5bc5843593e172a609976585d650268f7dfb3cc33f09c9b2a3c3"
     end
     on_intel do
       url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/beluga-server-darwin-x64.tar.gz"
-      sha256 "a812ccfa422e152c527b7469eaeccab018991619aa2cc3d4443c6322b2ccd152"
+      sha256 "5abd40aedd9ddd66f81e360fdcc4af979f66875f2a6a6c028fcd9f9ccd0d0840"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/beluga-server-linux-arm64.tar.gz"
-      sha256 "7e84453b0882ed15a02b3a0f15e1769e2b8f43ebc3abab35f57e814c2336d097"
+      sha256 "5490b2c8a4caeceadb0c33f6dea36c4fb67c60aaae63b9559550eb565820bb6f"
     end
     on_intel do
       url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/beluga-server-linux-x64.tar.gz"
-      sha256 "6ca36bbe5ed3b0f9ece31d5c5b9d98fa425bcd14255c0ebf0a0b3a3d17328c40"
+      sha256 "8777bb85611afa26de781f0123e0022edd00f6be462e499fbd55fb8013e7d7a6"
     end
   end
 
