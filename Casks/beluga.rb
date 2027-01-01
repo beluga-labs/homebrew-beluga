@@ -1,6 +1,6 @@
 cask "beluga" do
-  version "3.16.2"
-  sha256 "809c7e86979892f0050e0b16e3bcb1bb15de671cb1be927470a0c203d2bc91e8"
+  version "3.16.3"
+  sha256 "694d3f38c656aee6e340250b22d43a0dbd86407e0c1a8952dbcff7d69133ef65"
 
   url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/Beluga_#{version}_aarch64.dmg"
   name "Beluga"
