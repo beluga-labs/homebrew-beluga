@@ -13,22 +13,22 @@ class BelugaServer < Formula
   on_macos do
     on_arm do
       url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/beluga-server-darwin-arm64.tar.gz"
-      sha256 "6743996aad5d90ae056d7e151b45ac3f524af9530321388f14ed3e51fd618242"
+      sha256 "5f88574f77f0b1d7fc59469fffc82fe76b000714fa9629c4323ae5392c6c3b9e"
     end
     on_intel do
       url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/beluga-server-darwin-x64.tar.gz"
-      sha256 "b176bae0c6017a64f3f7e0253fc8b9edcb19c21bc0307899b843355c389b284b"
+      sha256 "dc88a68c6d2e9d1d60a287f88b347642e9c96e284a3c646b0d607a16991fb7b5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/beluga-server-linux-arm64.tar.gz"
-      sha256 "11129da8390f067d7fa4d5a3a3ccb2a63ccb195b8fa599f74bd55ebdc4cc6dfe"
+      sha256 "8a4925647a86fa4b6686736717abe766691793fa432f192200a422ed36b9771c"
     end
     on_intel do
       url "https://github.com/beluga-labs/beluga/releases/download/v#{version}-mac/beluga-server-linux-x64.tar.gz"
-      sha256 "9a9f21089ffe6bbf21338170fda29f829ef66c19b589568d39b3a2f2a34e487b"
+      sha256 "6ef398ea57c957db3c1f6dda2e390d52358cdb0e72e1b7a5dc1704d20ad165ed"
     end
   end
 
